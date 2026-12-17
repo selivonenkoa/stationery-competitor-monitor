@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Секреты
+.env
+.env.*
+!.env.example
+
+# Virtual env
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# Builds / binaries
+dist/
+build/
+*.exe
+*.spec
+
+# Локальные данные прогонов
+history.json
+samples/
+
+# OS junk
+.DS_Store
+Thumbs.db
